@@ -1,6 +1,6 @@
 # Tugas Pertemuan 5 - Complete Registration Form (Flutter)
 
-> Tugas Minggu ke-5: Membuat complete Android project menggunakan **Flutter** dengan implementasi semua materi yang dipelajari.
+> Tugas Minggu ke-5: Membuat complete Android project menggunakan **Flutter**.
 
 ---
 
